@@ -1,0 +1,90 @@
+.container-box .video-detail{
+    padding-bottom: 40px;
+}
+
+.container-box .video-detail img{
+    width: 280px;
+    height: 400px;
+    float: left;
+    margin-right: 50px;
+}
+
+.container-box .video-detail .info-detail{
+    line-height: 50px;
+    font-size: 16px;
+}
+
+.container-box .video-detail .info-detail h5{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.container-box .video-detail .info-detail .tags span{
+    padding: 5px 10px;
+    border: 1px solid #000;
+}
+
+.container-box .video-detail .info-detail p span{
+    font-weight: bold;
+}
+
+.container-box .video-detail .play-btn{
+    margin-top: 90px;
+}
+
+.container-box .video-detail .play-btn a{
+    width: 120px;
+    height: 50px;
+    display: inline-block;
+    text-align: center;
+    color: #fff;
+    background-color: #DC6B82;
+    border-radius: 6px;
+}
+
+.container-box .video-detail .play-btn a:hover{
+    background-color: rgb(170, 81, 81);
+}
+
+.container-box .synopsis div{
+    display: inline-block;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 2px;
+    background-color: #D8D8D8;
+}
+
+.container-box .synopsis p{
+    font-size: 16px;
+    text-indent: 2em;
+}
+
+.container-box .news-title{
+    padding: 15px 0;
+    border-bottom: 1px solid #cdcccc;;
+}
+
+.container-box .news-title h1{
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 8px;
+}
+
+.container-box .news-title div span{
+    padding-right: 10px;
+}
+
+.container-box .news-detail .news-img{
+    margin: 20px auto;
+    width: 800px;
+    height: 500px;
+    background: url(../img/news_list1.jpg)
+    
+}
+
+.container-box .news-detail p{
+    font-size: 16px;
+    line-height: 24px;
+    text-indent: 2em;
+}

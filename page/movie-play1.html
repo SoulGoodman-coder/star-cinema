@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摘星影院-电影</title>
+    <link rel="stylesheet" href="../static/layui/css/layui.css">
+    <link rel="stylesheet" href="../static/css/index.css">
+    <link rel="stylesheet" href="../static/css/container.css">
+    <link rel="stylesheet" href="../static/css/detail.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="header">
+        <div class="left">
+            <div class="logo"></div>
+        </div>
+        <div class="right">
+            <div class="nav">
+                <ul>
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="./movie.html" class="on">电影</a></li>
+                    <li><a href="./tvplay.html">电视剧</a></li>
+                    <li><a href="./comic.html">动漫</a></li>
+                    <li><a href="./news.html">最新资讯</a></li>
+                    <li><a href="./partner.html">合作伙伴</a></li>
+                </ul>
+            </div>
+            <div class="login-box">
+                <i class="layui-icon">&#xe612;</i>游客567
+                <div class="login-btn"><a href="./login.html">登录/注册</a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 搜索 -->
+    <div class="container-box bgWhite">
+        <div class="container">
+            <div class="upper">
+                <div class="left">
+                    <h3><em>电影</em></h3>
+                </div>
+                <div class="right">
+                </div>
+            </div>
+            <div class="con-right"></div>
+        </div>
+    </div>
+
+    <!-- 内容 -->
+    <div class="container-box bgWhite">
+        <div class="container">
+            <div id="dplayer"></div>
+            <div class="playerlist">
+                <span>肖申克的救赎</span>
+                <div>
+                    <ul>
+                        <li><a href="javascript:void(0)">国语版</a></li>
+                        <li><a href="javascript:void(0)">粤语版</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 版权栏 -->
+    <div class="footer">
+        <div class="container">
+            <div class="footer-nav">
+                <a href="../index.html">首页</a>
+                <a href="./movie.html">电影</a>
+                <a href="./tvplay.html">电视剧</a>
+                <a href="./comic.html">动漫</a>
+                <a href="./news.html">最新资讯</a>
+                <a href="./partner.html">合作伙伴</a>
+            </div>
+            <div class="copyright">
+                <span>Copyright © 2024 摘星影院</span>
+                <span>备案号：豫ICP备00000000号</span>
+            </div>
+        </div>
+    </div>
+    <script src="../static/dplayer/DPlayer.min.js"></script>
+    <script>
+        const dp = new DPlayer({
+            container: document.getElementById('dplayer'),
+            video: {
+                url: '../static/video/video.mp4',
+            },
+        });
+    </script>
+</body>
+</html>

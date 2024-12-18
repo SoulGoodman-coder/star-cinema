@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    font-family: 'FangSong', Arial, sans-serif;
+    min-width: 1300px;
+    user-select: none;         /* 禁止选中文字 */
+}
+
+/* 取消a标签默认样式 */
+a {
+    color: inherit;         /* 文字颜色继承父元素 */
+    text-decoration: none;  /* 去除下划线 */
+}
+
+/* 对鼠标悬停状态也去除下划线 */
+a:hover {
+    text-decoration: none;
+}
+
+/* 对激活状态也去除下划线 */
+a:active {
+    text-decoration: none;
+}
+
+/* 去除超链接在访问过后的颜色变化 */
+a:visited {
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.header {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;    /* 水平居中 */
+    align-items: center;        /* 垂直居中 */
+    background-color: #f6f6f6;
+    margin-bottom: 20px;
+}
+
+.header .left {
+    width: 25%;
+    height: 100%;
+}
+
+.header .right {
+    width: 75%;
+    height: 100%;
+    display: flex;
+    flex-wrap: nowrap;  /* 默认不换行 */
+}
+
+.logo {
+    width: 180px;
+    height: 60px;
+    background-image: url('../img/logo.png');
+    background-size: 100% 100%;
+    margin: 10px auto;
+}
+
+.nav {
+    width: 75%;
+    height: 100%;
+}
+
+.login-box {
+    width: 25%;
+    height: 100%;
+    font-size: 20px;
+    line-height: 80px;
+    display: flex;
+    flex-wrap: nowrap;  /* 默认不换行 */
+}
+
+.nav li{
+    float: left;
+    display: block;
+    line-height: 80px;
+}
+
+.nav li a {
+    font-size: 20px;
+    padding: 0 30px;
+    color: #000;
+}
+
+.header a:hover {
+    font-weight: bold;
+}
+
+.on {
+    font-weight: bold;
+}
+
+.login-btn {
+    width: 80px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: #7c7575;
+    margin: 24px 30px;
+    display: flex;
+    justify-content: center;    /* 水平居中 */
+    align-items: center;        /* 垂直居中 */
+}
+
+.login-btn a {
+    font-size: 15px;
+}
+
+.login-btn a:hover{
+    font-weight: bold;
+    color: #000;
+}
+
+#carousel {
+    margin: 0 auto;
+}
+
+#carousel img {
+    width: 100%;
+    height: 100%;
+}
+
+.container-box {
+    width: 100%;
+    background-color: #f8a135;
+    padding: 80px 0;
+    margin: 60px 0;
+    display: block;
+}
+
+.container-box .container{
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.container-box .container .title {
+    margin-bottom: 30px;
+}
+
+.container-box .container .title h3{
+    font-size: 36px;
+    padding-bottom: 5px;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+.container-box .container .title p{
+    color: #f6f0f0eb;
+}
+
+.picture-list {
+    width: 105%;
+}
+
+.picture-list li{
+    width: 380px;
+    margin: 0 25px 25px 0;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.picture-list .picture{
+    width: 380px;
+    height: 220px;
+}
+
+.picture-list .picture img{
+    width: 100%; /* 图片宽度填充容器 */
+    height: 100%; /* 图片高度填充容器 */
+    object-fit: cover; /* 保持比例，填充整个容器 */
+    object-position: center; /* 图片居中 */
+}
+
+.picture-list .remark{
+    background-color: #fff;
+    padding: 18px 15px;
+}
+
+.picture-list .remark h5{
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}
+
+.picture-list li:hover .remark{
+    background-color: #000;
+}
+
+.picture-list li:hover .remark>*{
+    color: #fff;
+}
+
+.bgWhite {
+    background-color: #fff;
+}
+
+.bgWhite .container .title h3{
+    color: #000;
+}
+
+.bgWhite .container .title p{
+    color: #212020;
+}
+
+.bgWhite .picture-list .remark {
+    border: 2px solid #cfc7c7;
+    border-width: 0 1px 1px;
+}
+
+.news-list {
+    width: 105%;
+}
+
+.news-list li{
+    width: 250px;
+    margin: 0 25px 25px 0;
+    display: inline-block;
+    overflow: hidden;
+    padding: 25px 15px;
+    border: 1px solid #ededed;
+}
+
+.news-list .news-data .y {
+    display: block;
+}
+
+.news-list .news-data .md {
+    display: block;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.news-list i {
+    display: block;
+    width: 60px;
+    height: 1px;
+    background: #333;
+    margin: 20px 0 30px;
+}
+
+.news-list h5 {
+    display: block;
+    font-weight: bold;
+}
+
+.news-list .remark p{
+    padding: 10px 0 15px;
+}
+
+.news-list li:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* 鼠标悬停时的阴影 */
+}
+
+.footer {
+    background-color: #f6f6f6;
+    padding: 30px 0 10px;
+    text-align: center;
+    width: 100%;
+}
+
+.footer .footer-nav a{
+    color: #000;
+}
+
+.footer .copyright {
+    padding: 10px 0;
+}
+
+.footer .footer-nav a:hover{
+    font-weight: bold;
+}

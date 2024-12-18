@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 取消a标签默认样式 */
+a {
+  color: inherit; /* 文字颜色继承父元素 */
+  text-decoration: none; /* 去除下划线 */
+}
+/* 对鼠标悬停状态也去除下划线 */
+a:hover {
+  text-decoration: none;
+}
+/* 对激活状态也去除下划线 */
+a:active {
+  text-decoration: none;
+}
+/* 去除超链接在访问过后的颜色变化 */
+a:visited {
+  color: inherit;
+}
+
+.login-box {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  background-image: url('../img/login_bg.jpeg');
+  background-size: 100% 100%;
+}
+
+.from-login {
+  width: 1000px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+}
+
+.from-login .left {
+  width: 450px;
+  height: 100%;
+  background-image: url('../img/login_bg_left.jpg');
+  background-size: 100% 100%;
+}
+
+.from-login .right {
+  width: 550px;
+  height: 100%;
+}
+
+.main{
+  padding: 0 30px;
+}
+
+.select {
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  cursor: pointer;
+  color: rgb(70, 70, 70);
+}
+
+.select .active {
+  font-size: 35px;
+  color: #e40914;
+  font-weight: 800;
+}
+
+.msg {
+  font-size: 15px;
+  color: rgb(70, 70, 70);
+  margin-bottom: 30px;
+}
+
+.input{
+  width: 60%;
+  height: 50px;
+  line-height: 50px;
+  padding: 0 21px;
+  margin-bottom: 20px;
+  color: #aaa;
+  border-radius: 5px;
+  border: 1px solid #eee;
+  font-style: italic;
+}
+
+.input-btn {
+  width: 70%;
+  height: 50px;
+  background-color: #e40914;
+  color: #fff;
+  text-align: center;
+  border-radius: 30px;
+  margin: 30px 0;
+  line-height: 50px;
+  cursor: pointer;
+}
+
+.forget-pasword {
+  color: #666;
+  cursor: pointer;
+}
+
+button {
+  margin-left: 20px;
+}
