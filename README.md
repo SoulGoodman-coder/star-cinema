@@ -20,6 +20,10 @@ https://github.com/DIYgod/DPlayer/archive/refs/tags/v1.27.0.zip
 
 ## 更新日志
 
+### 2024/12/23
+
++ 页面素材添加
+
 ### 2024/12/18
 
 + 初步完成静态网站
